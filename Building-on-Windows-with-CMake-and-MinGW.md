@@ -13,4 +13,4 @@ cd build
 cmake .. -G "MinGW Makefiles"
 mingw32-make
 ```
-1. if all goes well you should now have the masbcpp programs `compute_ma.exe` and `compute_normals.exe`
+if all goes well you should now have the masbcpp programs `compute_ma.exe` and `compute_normals.exe`

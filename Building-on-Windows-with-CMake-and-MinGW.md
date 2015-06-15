@@ -1,4 +1,4 @@
-Follow these steps:
+Follow these steps (tested on Windows 8.1):
 
 1. download and execute the [CMake Win32 Installer](http://www.cmake.org/download/). Make sure to set the PATH variable during installation
 1. download and install [mingw-w64](http://mingw-w64.yaxm.org/doku.php/download/mingw-builds). The default options work
